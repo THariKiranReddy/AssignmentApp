@@ -5,13 +5,12 @@ This project is a simple full-stack e-commerce web application that allows users
 It is built using React.js for the frontend, Node.js with Express.js for the backend, and MongoDB as the database.
 
 ## Folder Structure
-AssignmentApp/
- ┣ Frontend/       # React-based frontend
- ┣ Backend/        # Node.js + Express backend with MongoDB
-#Frontend
-Technologies Used
+ AssignmentApp/Frontend/       # React-based frontend
+ AssignmentApp/Backend/        # Node.js + Express backend with MongoDB
+# Frontend
+   Technologies Used
 
-React.js,HTML5, CSS3,JavaScript (ES6+)
+   React.js,HTML5, CSS3,JavaScript (ES6+)
 
 # Features
 
