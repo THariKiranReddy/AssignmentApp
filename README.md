@@ -1,24 +1,24 @@
-### Basic E-commerce Assignment using React, Node.js, and MongoDB
-Overview
+# Basic E-commerce Assignment using React, Node.js, and MongoDB
+   Overview
 
-This project is a simple full-stack e-commerce web application that allows users to view products, add them to the cart, proceed to checkout, and generate a receipt.
-It is built using React.js for the frontend, Node.js with Express.js for the backend, and MongoDB as the database.
+  This project is a simple full-stack e-commerce web application that allows users to view products, add them to the cart, proceed to checkout, and generate a receipt.
+  It is built using React.js for the frontend, Node.js with Express.js for the backend, and MongoDB as the database.
 
 ## Folder Structure
  AssignmentApp/Frontend/       # React-based frontend
  AssignmentApp/Backend/        # Node.js + Express backend with MongoDB
-# Frontend
+## Frontend
    Technologies Used
 
    React.js,HTML5, CSS3,JavaScript (ES6+)
 
-# Features
+### Features
 
   1.Displays a list of products
   2.Add and remove items from the cart
   3.Checkout and receipt generation pages
 
-# How to Run
+### How to Run
 Navigate to the Frontend folder
 
 cd Frontend
@@ -39,18 +39,18 @@ Open the application in your browser at
 http://localhost:3000
 
 ## Backend
-# Technologies Used
+### Technologies Used
 
 Node.js,Express.js,MongoDB (Mongoose)
 
-# Features
+### Features
   1.Product data management
 
   2.Cart and checkout handling
 
   3.API endpoints for frontend integration
 
-# How to Run
+### How to Run
 
   Navigate to the Backend folder
 
@@ -77,6 +77,6 @@ Node.js,Express.js,MongoDB (Mongoose)
 
 http://localhost:5000
 
-# Integration
+### Integration
 
 The frontend communicates with the backend using RESTful APIs for fetching and managing data related to products, carts, and orders.
