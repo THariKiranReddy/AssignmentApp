@@ -1,0 +1,26 @@
+.fm{
+    display:flex;
+    flex-direction:column;
+    justify-content: center; 
+  align-items: center; 
+  margin-top:200px;
+  margin-left:600px;
+  border-radius:40px;
+  height:300px;
+  width:400px;
+  background-color:lightblue;
+
+}
+.fm button{
+    background-color:#007FFF;
+    color:white;
+     border:transparent;
+    border-radius:4px;
+    padding:4px;
+    margin-top:10px;
+}
+.fm button:hover{
+    cursor:pointer;
+    border:transparent;
+    border-radius:4px;
+}

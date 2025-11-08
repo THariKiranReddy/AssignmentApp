@@ -1,0 +1,15 @@
+.name{
+    display:flex;
+    flex-direction:column;
+    background-color:#007FFF;
+    width:400px;
+    height:200px;
+    border-radius:5px;
+    justify-content:center;
+    color:white;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    align-items:center;
+    align-content:center;
+    margin-top:200px;
+    margin-left:600px;
+}

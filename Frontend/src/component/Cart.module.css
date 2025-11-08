@@ -1,0 +1,44 @@
+.cart{
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin-bottom: 10px;
+     border-bottom: 1px solid #ccc;
+     padding:20px;
+}
+.container{
+    width:500px;
+    height:auto;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius:5px;
+}
+.btn{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+.total{
+    padding:20px;
+}
+.btn button{
+    background-color:#007FFF;
+    border-radius:4px;
+    color:white;
+    border:transparent;
+    cursor:pointer;
+}
+.btn button:hover{
+    background-color:lightblue;
+    color:black;
+}
+.container h2{
+    text-align:center;
+    background-color:lightblue;
+    padding:10px;
+}
+.price{
+    background-color:red;
+    color:white;
+    padding:4px;
+    border-radius:4px;
+}
