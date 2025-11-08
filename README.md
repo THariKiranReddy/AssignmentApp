@@ -4,6 +4,9 @@
   This project is a simple full-stack e-commerce web application that allows users to view products, add them to the cart, proceed to checkout, and generate a receipt.
   It is built using React.js for the frontend, Node.js with Express.js for the backend, and MongoDB as the database.
 
+# Demo video link 
+  https://drive.google.com/file/d/1ZBCOX4lhIMV-6kHOAsm78WqLnjrVDo0L/view?usp=sharing
+
 ## Folder Structure
  AssignmentApp/Frontend/       # React-based frontend
  AssignmentApp/Backend/        # Node.js + Express backend with MongoDB
