@@ -1,4 +1,4 @@
-##Basic E-commerce Assignment using React, Node.js, and MongoDB
+###Basic E-commerce Assignment using React, Node.js, and MongoDB
 Overview
 
 This project is a simple full-stack e-commerce web application that allows users to view products, add them to the cart, proceed to checkout, and generate a receipt.
